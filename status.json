@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T14:12:58.449752Z",
+  "generated_at": "2026-11-29T14:15:39.616897Z",
   "schema_name": "device-update",
   "healthy": true,
   "sources": [
@@ -8,8 +8,8 @@
       "id": "samsung-security-updates",
       "enabled": true,
       "health": "ok",
-      "checked_at": "2026-11-28T14:12:58.449752Z",
-      "last_success_at": "2026-11-28T14:12:58.449752Z",
+      "checked_at": "2026-11-29T14:15:39.616897Z",
+      "last_success_at": "2026-11-29T14:15:39.616897Z",
       "consecutive_failures": 0,
       "records": 168,
       "previous_records": 168,
@@ -38,7 +38,7 @@
       "note": null,
       "terms": {
         "reviewed_on": "2026-10-30",
-        "checked_at": "2026-11-22T13:21:37.744226Z",
+        "checked_at": "2026-11-29T14:15:40.219995Z",
         "pages": {
           "https://security.samsungmobile.com/workScope.smsb": "b9612a69261024746e83bb4726edda37e729b23a708f6467882f6e29a6ba4a66",
           "https://security.samsungmobile.com/robots.txt": "absent"
