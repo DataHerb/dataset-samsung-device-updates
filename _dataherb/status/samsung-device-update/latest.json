@@ -13,24 +13,24 @@
     "url": "https://github.com/DataHerb/dataset-samsung-device-updates"
   },
   "run": {
-    "id": "47039557326-1",
+    "id": "47277607356-1",
     "status": "success",
-    "started_at": "2026-12-03T05:01:53Z",
-    "finished_at": "2026-12-03T05:01:55Z",
-    "duration_seconds": 1.88,
+    "started_at": "2026-12-04T05:57:20Z",
+    "finished_at": "2026-12-04T05:57:23Z",
+    "duration_seconds": 2.442,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/DataHerb/dataset-samsung-device-updates/actions/runs/47039557326"
+    "url": "https://github.com/DataHerb/dataset-samsung-device-updates/actions/runs/47277607356"
   },
   "last_success": {
-    "id": "47039557326-1",
+    "id": "47277607356-1",
     "status": "success",
-    "started_at": "2026-12-03T05:01:53Z",
-    "finished_at": "2026-12-03T05:01:55Z",
-    "duration_seconds": 1.88,
+    "started_at": "2026-12-04T05:57:20Z",
+    "finished_at": "2026-12-04T05:57:23Z",
+    "duration_seconds": 2.442,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/DataHerb/dataset-samsung-device-updates/actions/runs/47039557326"
+    "url": "https://github.com/DataHerb/dataset-samsung-device-updates/actions/runs/47277607356"
   },
   "datasets": [
     {
@@ -59,5 +59,5 @@
     "name": "gleanyard",
     "version": "0.10.0"
   },
-  "written_at": "2026-12-03T05:01:55Z"
+  "written_at": "2026-12-04T05:57:23Z"
 }
